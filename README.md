@@ -29,7 +29,9 @@ best-practice/
 │   └── guide-template.md      ← copy this to start a new guide
 └── software-development/
     └── web-development/
-        └── php-laravel-mysql-security.md
+        ├── php-laravel-mysql-security.md
+        ├── go-postgres-security.md
+        └── typescript-nextjs-security.md
 ```
 
 As the project grows, new top-level areas sit alongside `software-development/` — for example `personal-finance/`, `health-and-fitness/`, `home/`, `writing/`, and so on. Each area is just a folder of guides.
@@ -39,6 +41,8 @@ As the project grows, new top-level areas sit alongside `software-development/` 
 | Area | Guide | Scope | Status |
 |------|-------|-------|--------|
 | Software Development → Web | [PHP, Laravel & MySQL Security](software-development/web-development/php-laravel-mysql-security.md) | 17-phase security checklist (OWASP, MITRE ATT&CK/D3FEND, Essential Eight, CIS, NIST) | ✅ Mature |
+| Software Development → Web | [Go & PostgreSQL Security](software-development/web-development/go-postgres-security.md) | 15-phase security + code-quality checklist (OWASP, MITRE ATT&CK/D3FEND, Essential Eight, ASD ISM, Effective Go); simplicity-first | ✅ Mature |
+| Software Development → Web | [TypeScript & Next.js Security + UX](software-development/web-development/typescript-nextjs-security.md) | 11-phase frontend security checklist plus the UX/accessibility baseline every app must have (OWASP, WCAG 2.2 AA) | ✅ Mature |
 
 ### Planned areas
 
